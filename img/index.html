@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Old Is Gold – Luxury Cars Hamburg</title>
+<link rel="stylesheet" href="style.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <div class="nav-brand">
+      <span class="brand-icon">⚙</span>
+      <span class="brand-text">LUXURY CARS <span class="gold">HAMBURG</span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#components">Components</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-img-wrap">
+    <img src="data:image/png;base64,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" alt="Old Is Gold – Luxury Cars Hamburg vintage concept car" class="hero-vehicle"/>
+  </div>
+  <div class="hero-content">
+    <p class="hero-sub">LUXURY CARS HAMBURG PRESENTS</p>
+    <h1 class="hero-title">OLD IS <span class="gold-text">GOLD</span></h1>
+    <p class="hero-tagline">A Timeless Vintage Luxury Concept</p>
+    <div class="hero-divider"></div>
+    <p class="hero-desc">Where century-old coachbuilding artistry meets modern luxury engineering. Every rivet tells a story. Every curve commands reverence.</p>
+    <a href="#components" class="btn-gold">Explore the Vehicle</a>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>Scroll to Discover</span>
+    <div class="scroll-arrow"></div>
+  </div>
+</section>
+
+<!-- ═══ OVERVIEW ═══ -->
+<section class="overview-section" id="overview">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">THE CONCEPT</p>
+      <h2 class="section-title">Anatomy of <span class="gold-text">Elegance</span></h2>
+      <div class="gold-rule"></div>
+      <p class="section-intro">This extraordinary concept vehicle fuses the ceremonial proportions of a 1920s prestige automobile with the ground-conquering stance of a modern luxury SUV. Hand-beaten coachwork, solid brass hardware, and full-grain Nappa leather are united with forged alloy wheels, adaptive suspension, and contemporary LED lighting — producing a machine that exists outside of time.Anyone who experiences this vehicle will feel transported to the year 2050. It is more than just a car — it is a futuristic flying machine that blends timeless heritage with advanced innovation.</p>
+    </div>
+    <div class="stats-row">
+      <div class="stat-card">
+        <span class="stat-num">100<span class="gold-text">+</span></span>
+        <span class="stat-label">Years of Heritage</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">140<span class="gold-text">+</span></span>
+        <span class="stat-label">Brass Components</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">22<span class="gold-text">"</span></span>
+        <span class="stat-label">Forged Alloy Wheels</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">1<span class="gold-text">of1</span></span>
+        <span class="stat-label">Bespoke Commission</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COMPONENTS ═══ -->
+<section class="components-section" id="components">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">COMPONENT ANALYSIS</p>
+      <h2 class="section-title">Every Detail, <span class="gold-text">Considered</span></h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="parts-grid">
+
+      <!-- FRONT GRILL -->
+      <div class="part-card" id="part-grill">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-10 224846.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Front Grille Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">01</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Front</span> Grille</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Radiator Grille</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">MATERIAL</span>
+              <span class="meta-val">Chrome &amp; Solid Brass</span>
+            </div>
+          </div>
+          <p class="part-desc">The upright vertical bar grille stands as the ceremonial face of this concept. Individually hand-polished chrome bars are set within a solid brass surround, referencing the prestigious radiator designs of early twentieth-century coachbuilders with absolute fidelity.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Houses and protects the engine cooling radiator while defining the vehicle's visual identity at the front fascia.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">The vertical cathedral of chrome communicates power, heritage, and aristocratic refinement in a single architectural statement.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">Solid brass construction — irreproducible by machine — transforms a functional element into gallery-grade sculpture.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HEADLIGHTS -->
+      <div class="part-card" id="part-headlights">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-10 224902.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Headlight Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">02</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Head</span>lights</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Acetylene Lamp Cluster</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">TECHNOLOGY</span>
+              <span class="meta-val">LED Matrix / Brass Bezel</span>
+            </div>
+          </div>
+          <p class="part-desc">Oversized round headlamps in hand-polished brass bezels faithfully reference the acetylene lamp technology of the early automobile era. Each unit is internally re-engineered with full LED matrix technology — contemporary performance concealed within a perfectly period-correct shell.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Provides forward road illumination and lateral visibility while projecting a distinctive warm night signature.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">The circular form and warm brass housing create jewellery-grade focal points on the front elevation.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">Brass bezels deepen in patina with age — a living material that grows more beautiful with every mile.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- GOLDEN DETAILS -->
+      <div class="part-card" id="part-golden">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-10 224914.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Golden Hardware Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">03</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Golden</span> Details</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Solid Brass Hardware</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">FINISH</span>
+              <span class="meta-val">Hand-Polished Naval Brass</span>
+            </div>
+          </div>
+          <p class="part-desc">Over 140 individual external hardware elements — grille surrounds, lamp bezels, bonnet louvres, door hinges, step mouldings, and the radiator cap — are cast in solid naval brass and hand-polished to a warm living finish. These details do not age; they deepen with character.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Provides structural fastening, decorative definition, and material authenticity to all exterior surfaces.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">Warm gold tones thread a continuous visual narrative across the entire vehicle, unifying form and material.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">In an era of injection-moulded plastic trim, solid brass hardware is a radical declaration of permanent quality.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LEATHER SEATS -->
+      <div class="part-card" id="part-seats">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-11 153705.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Leather Seats Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">04</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Leather</span> Seats</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Cabin Seating</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">MATERIAL</span>
+              <span class="meta-val">Full-Grain Nappa Leather</span>
+            </div>
+          </div>
+          <p class="part-desc">Full-grain Nappa leather in deep cognac and mahogany tones covers each bucket seat, hand-stitched by master saddlers using traditional diamond-quilting patterns employed by pre-war coachbuilders. The seating is designed to be both ergonomic instrument and primary sensory experience.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Provides ergonomic support and tactile luxury for all occupants across all driving conditions and journey durations.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">Authentic materials, irreproducible by machine alone, transform the act of driving into an immersive heritage ritual.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">Heritage European tannery leather sourced hide-by-hide, each piece selected for grain consistency and natural beauty.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WHEELS & TYRES -->
+      <div class="part-card" id="part-wheels">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-11 154446.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Wheels &amp; Tires Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">05</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Wheels</span> &amp; Tires</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Forged Alloy System</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">SIZE</span>
+              <span class="meta-val">22" Multi-Spoke Forged</span>
+            </div>
+          </div>
+          <p class="part-desc">Twenty-two-inch multi-spoke forged aluminium wheels finished in satin gold with a deep-dish profile are drawn directly from the luxury SUV segment. Wrapped in ultra-high-performance low-profile tyres, they represent the most visible and electrifying fusion of eras within this design concept.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Transmits all driving, braking, and cornering forces between the vehicle and road surface with total confidence.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">The contrast between vintage coachwork and contemporary alloys creates precisely the visual tension this concept intends.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">Satin gold powder coat finish mirrors the brass hardware programme — a deliberate material dialogue across the vehicle.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIDE PROFILE -->
+      <div class="part-card" id="part-side">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-11 153744.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Side Profile Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">06</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Side</span> Profile</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Coachbuilt Bodywork</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">TECHNIQUE</span>
+              <span class="meta-val">Hand-Beaten Aluminium</span>
+            </div>
+          </div>
+          <p class="part-desc">The long, unbroken side body features gently arched running board lines, exposed sculptural brass door hinges, and a subtly convex surface that distributes light with exceptional visual depth. Every panel is hand-beaten aluminium over an ash wood former — a technique unchanged since the 1920s.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Provides structural rigidity to the lower body, houses mechanical systems, and protects occupants laterally.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">The side body communicates proportion, stance, and visual length — the canvas upon which automotive sculpture is practised.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">No two panels are mathematically identical — the human imperfection of hand-forming is the entire point of luxury coachwork.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- STEERING -->
+      <div class="part-card" id="part-steering">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-11 153835.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Steering Area Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">07</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Steering</span> Area</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Vintage Steering Column</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">MATERIAL</span>
+              <span class="meta-val">Circassian Walnut &amp; Brass</span>
+            </div>
+          </div>
+          <p class="part-desc">A large-diameter steering wheel in solid Circassian walnut, inlaid with a hand-turned aluminium boss and a single brass horn ring, sits atop a collapsible aluminium steering column with modern dual-axis adjustment — bridging period authenticity with contemporary active safety architecture.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Transmits driver input to the front axle with a communicative, progressive, and wholly analogue steering feel.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">The steering wheel is the primary point of contact between driver and machine — it must justify the vehicle's prestige at every input.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">Natural walnut grain, unique to each wheel, ensures no two examples of this vehicle share an identical cockpit experience.</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CHASSIS -->
+      <div class="part-card" id="part-chassis">
+        <div class="part-img-wrap">
+          <div class="part-img-placeholder">
+            <div class="placeholder-inner">
+              <span class="placeholder-icon"><img src="Screenshot 2026-06-11 153855.png" alt=""></span>
+              <span class="placeholder-text">INSERT ZOOMED IMAGE<br/>Chassis Structure Close-Up</span>
+            </div>
+          </div>
+          <div class="part-badge">08</div>
+        </div>
+        <div class="part-body">
+          <h3 class="part-name"><span class="gold-text">Chassis</span> Structure</h3>
+          <div class="part-rule"></div>
+          <div class="part-meta-row">
+            <div class="part-meta">
+              <span class="meta-label">COMPONENT</span>
+              <span class="meta-val">Ladder-Frame Architecture</span>
+            </div>
+            <div class="part-meta">
+              <span class="meta-label">MATERIAL</span>
+              <span class="meta-val">Chromoly Steel</span>
+            </div>
+          </div>
+          <p class="part-desc">A bespoke chromoly steel ladder-frame chassis — inspired by 1920s box-section construction and validated by finite-element analysis — provides the structural foundation of this concept. It offers period-correct visual geometry with contemporary torsional rigidity and crash compliance.</p>
+          <div class="part-attributes">
+            <div class="attr"><span class="attr-label">Function</span><span class="attr-val">Primary load-bearing structure providing mounting points for suspension, powertrain, coachwork, and interior systems.</span></div>
+            <div class="attr"><span class="attr-label">Design Purpose</span><span class="attr-val">Its honest, exposed geometry — visible beneath the running boards — communicates strength without ostentation.</span></div>
+            <div class="attr"><span class="attr-label">Luxury Value</span><span class="attr-val">The chassis is the silent testament to engineering integrity: the foundation upon which all luxury is built and trusted.</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section class="gallery-section" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">VISUAL PORTFOLIO</p>
+      <h2 class="section-title">Vehicle <span class="gold-text">Gallery</span></h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="gallery-hero">
+      <img src="data:image/png;base64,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" alt="Old Is Gold – Full vehicle view" class="gallery-main-img"/>
+      <div class="gallery-overlay">
+        <p class="gallery-caption">Old Is Gold – Luxury Cars Hamburg</p>
+        <p class="gallery-sub-caption">Old Is Gold – Luxury Cars Hamburg Pakistan · 2026 Concept Project · Made by Aiza Farooq</p>
+      </div>
+    </div>
+    <div class="gallery-thumbs">
+      <div class="gallery-thumb placeholder-thumb"><span>Front Elevation</span></div>
+      <div class="gallery-thumb placeholder-thumb"><span>Rear Three-Quarter</span></div>
+      <div class="gallery-thumb placeholder-thumb"><span>Interior Detail</span></div>
+      <div class="gallery-thumb placeholder-thumb"><span>Engine Bay</span></div>
+      <div class="gallery-thumb placeholder-thumb"><span>Wheel Detail</span></div>
+      <div class="gallery-thumb placeholder-thumb"><span>Brass Hardware</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ BRAND STATEMENT ═══ -->
+<section class="brand-section">
+  <div class="brand-overlay"></div>
+  <div class="container brand-content">
+    <p class="section-eyebrow light">BRAND PHILOSOPHY</p>
+    <h2 class="brand-title">True Luxury Has <span class="gold-text">No Expiry Date</span></h2>
+    <div class="gold-rule centered"></div>
+    <p class="brand-statement">At Luxury Cars Hamburg, we believe that the finest automobiles are not defined by their year of production, their power output, or their specification sheets. They are defined by the intention with which they were made. Old Is Gold is our statement of that belief — a vehicle that preserves the irreplaceable heritage of early automotive artisanship while embracing the engineering mastery of the present day. It is not a relic. It is not a replica. It is a living argument that true luxury has no expiry date.</p>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow">GET IN TOUCH</p>
+      <h2 class="section-title">Commission a <span class="gold-text">Masterpiece</span></h2>
+      <div class="gold-rule"></div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h3 class="contact-heading">Luxury Cars Hamburg</h3>
+        <p class="contact-tagline">Old Is Gold Automotive Design · Pakistan</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">msfarooqrazabhutto@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">✆</span>
+            <span>+49-0000000000</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">⊕</span>
+            <span>Pakistan</span>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://twitter.com" target="_blank" class="social-btn" aria-label="Twitter/X">
+            <i class="fab fa-x-twitter"></i>
+          </a>
+          <a href="https://instagram.com" target="_blank" class="social-btn" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://youtube.com" target="_blank" class="social-btn" aria-label="YouTube">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="https://facebook.com" target="_blank" class="social-btn" aria-label="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" onsubmit="handleForm(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your full name" required/>
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Subject</label>
+          <input type="text" placeholder="Commission enquiry / Media / Investment"/>
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea rows="5" placeholder="Tell us about your vision..."></textarea>
+        </div>
+        <button type="submit" class="btn-gold full-width">Send Enquiry</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="footer-inner container">
+    <div class="footer-brand">
+      <p class="footer-name">LUXURY CARS <span class="gold-text">HAMBURG</span></p>
+      <p class="footer-tagline">Old Is Gold · A Timeless Vintage Luxury Concept</p>
+    </div>
+    <div class="footer-links">
+      <a href="#hero">Home</a>
+      <a href="#overview">Overview</a>
+      <a href="#components">Components</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="footer-social">
+      <a href="https://twitter.com" target="_blank" aria-label="Twitter">
+        <i class="fab fa-x-twitter"></i>
+      </a>
+      <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+      <a href="https://youtube.com" target="_blank" aria-label="YouTube">
+        <i class="fab fa-youtube"></i>
+      </a>
+      <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+        <i class="fab fa-facebook-f"></i>
+      </a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 Luxury Cars Hamburg. All rights reserved. · Crafted with Passion in Hamburg,Made by Aiza Farooq PAKISTAN.</p>
+  </div>
+</footer>
+
+<script>
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 60);
+});
+
+document.getElementById('hamburger').addEventListener('click', () => {
+  document.getElementById('navLinks').classList.toggle('open');
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    e.preventDefault();
+    document.getElementById('navLinks').classList.remove('open');
+    const t = document.querySelector(a.getAttribute('href'));
+    if (t) t.scrollIntoView({ behavior: 'smooth' });
+  });
+});
+
+function handleForm(e) {
+  e.preventDefault();
+  const note = document.getElementById('formNote');
+  note.textContent = 'Thank you. Our atelier team will respond within 24 hours.';
+  note.style.color = '#C9A84C';
+  e.target.reset();
+}
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.part-card, .stat-card, .contact-grid').forEach(el => {
+  observer.observe(el);
+});
+</script>
+</body>
+</html>
